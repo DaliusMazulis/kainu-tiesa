@@ -28,9 +28,9 @@
       "2026.10.26"
     ],
     "price_context": "1,19 2,79 ROKIŠKIO sviestas, 82 % rieb., 200 g",
-    "last_checked_at": "2026-12-03T07:56:16.689748+00:00",
-    "last_verified_at": "2026-12-03T07:56:16.689748+00:00",
-    "evidence_sha256": "3751a25624b072927e365dca17dabe976e512e18ce8c7eee2a866bbd4c0fe533"
+    "last_checked_at": "2026-12-04T15:08:50.059354+00:00",
+    "last_verified_at": "2026-12-04T15:08:50.059354+00:00",
+    "evidence_sha256": "7c89f70c51443ba3e4f764637eb258312d577fca4dbeb9cfcf906cd434b204f6"
   },
   {
     "store": "Rimi",
@@ -56,10 +56,10 @@
       "2026.10.26"
     ],
     "price_context": "2,89 4,99 Antienos filė su prieskoniais KITCHEN ME, 170 g",
-    "last_checked_at": "2026-12-03T07:56:16.689748+00:00",
+    "last_checked_at": "2026-12-04T15:08:50.059354+00:00",
     "source_check": "verified",
-    "last_verified_at": "2026-12-03T07:56:16.689748+00:00",
-    "evidence_sha256": "3751a25624b072927e365dca17dabe976e512e18ce8c7eee2a866bbd4c0fe533"
+    "last_verified_at": "2026-12-04T15:08:50.059354+00:00",
+    "evidence_sha256": "7c89f70c51443ba3e4f764637eb258312d577fca4dbeb9cfcf906cd434b204f6"
   },
   {
     "store": "Rimi",
@@ -90,8 +90,8 @@
       "2026.11.30"
     ],
     "price_context": "ROKIŠKIO sviestas, 82 % rieb., 200 g (6,45 € / kg) 1,29 2,79",
-    "evidence_sha256": "9651377a32502f5541199864ec2e2651e8d555f8bbd33a551876167996452ef6",
-    "last_checked_at": "2026-12-03T07:56:16.689748+00:00",
-    "last_verified_at": "2026-12-03T07:56:16.689748+00:00"
+    "evidence_sha256": "1e84e961b7d77c585bf2ca12bc3eb3b20edc2123d4b0f314fb061019ffc50b07",
+    "last_checked_at": "2026-12-04T15:08:50.059354+00:00",
+    "last_verified_at": "2026-12-04T15:08:50.059354+00:00"
   }
 ]
