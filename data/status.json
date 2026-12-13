@@ -1,64 +1,64 @@
 {
-  "updated_at": "2026-12-12T22:31:47.136740+00:00",
+  "updated_at": "2026-12-13T21:59:39.221602+00:00",
   "sources": [
     {
       "store": "Rimi",
       "status": "ok",
-      "observations": 390,
+      "observations": 389,
       "errors": [],
       "pages": [
         {
           "url": "https://www.rimi.lt/e-parduotuve/lt/paieska?query=pienas",
           "count": 40,
-          "sha256": "727f4f756fe8564cf78b78c4acca5a457f2b939bb07016eb2ddc8804f3ba0304"
+          "sha256": "c4dcc4582042a9e5143cf997c25bca90b6e4b7efe7f329f6340e06d2f2f841f9"
         },
         {
           "url": "https://www.rimi.lt/e-parduotuve/lt/paieska?query=kava",
           "count": 40,
-          "sha256": "f7c46c5199a04ee4465a9aa6cf611882d914f932208312fa63336b2c37336f3c"
+          "sha256": "aa1bea1c50c69a1a0985ac6e3c0c47684ce215e3acf7bfcc93e6719c63840a35"
         },
         {
           "url": "https://www.rimi.lt/e-parduotuve/lt/paieska?query=sviestas",
           "count": 39,
-          "sha256": "64f6375d6fb90cef3666567087189f308fa589f6660edb25d1782fe096004a17"
+          "sha256": "c1b915e0f3cdb1f33edbbd946cb2a3a9f6a452a8a4b0ff38b55e8bbcb71743be"
         },
         {
           "url": "https://www.rimi.lt/e-parduotuve/lt/paieska?query=duona",
           "count": 38,
-          "sha256": "55fe1a9e06e318fb5142479b6198f3b166fb2883c92764e9a820c889458a50c6"
+          "sha256": "c76e4ac140d23477fe87142f1f8cc88f889efb1632a8979035aad2240b39ed0a"
         },
         {
           "url": "https://www.rimi.lt/e-parduotuve/lt/paieska?query=kiausiniai",
           "count": 40,
-          "sha256": "7c5bdfb4681158ba21281d4a2ff4d887e111eca7c1b8b7597c928e0aa8f98239"
+          "sha256": "63714b027e2f969c3ad284b28a1c95eff7fcc0b5ebdc13cfbfeef80fbf4e29ca"
         },
         {
           "url": "https://www.rimi.lt/e-parduotuve/lt/paieska?query=cukrus",
           "count": 40,
-          "sha256": "8df85302592bae505a02019581a8df485d7b46ee2794c15e04a1b6130daccbc4"
+          "sha256": "7e4c3cf04b1615de9c2326d720ded8dab3dc38d8902d71fbf73f60574cdb7f5f"
         },
         {
           "url": "https://www.rimi.lt/e-parduotuve/lt/paieska?query=suris",
           "count": 40,
-          "sha256": "a1986e9edfbec0316055242aa4e9302fcd12761711a2956c9f1cacad42ec76c2"
+          "sha256": "50b0e7d5e2b92548b2799a0b89c62cee0842216320f6a5170aa583386bfc4fd5"
         },
         {
           "url": "https://www.rimi.lt/e-parduotuve/lt/paieska?query=arbata",
           "count": 40,
-          "sha256": "67fa3081a6bbaf8716f6864ee6f3a74a715114996e432b6d1bf95b9d468e06f0"
+          "sha256": "cd0e36aeffd2a734919001955f73db57ef3d54f4993cca9d2214e9972881838c"
         },
         {
           "url": "https://www.rimi.lt/e-parduotuve/lt/paieska?query=mesa",
-          "count": 33,
-          "sha256": "6b47b3bab137347add340da7074a725eb11ca668449936ea2a80633044e4eedd"
+          "count": 32,
+          "sha256": "2e975dabd568c08baac558ef89c92c639f7cf139367bb6a527cb8647490664b7"
         },
         {
           "url": "https://www.rimi.lt/e-parduotuve/lt/paieska?query=aliejus",
           "count": 40,
-          "sha256": "71aa786635426fa74ed98f02e402fb7a99920f3c88ef8a9cd3918e1fe9045b49"
+          "sha256": "14fc8de0683acdec6d56199b54e79926d09e515bbbaa51861dc59ae9d70b47db"
         }
       ],
-      "checked_at": "2026-12-12T22:31:47.136740+00:00"
+      "checked_at": "2026-12-13T21:59:39.221602+00:00"
     },
     {
       "store": "Aibė",
@@ -69,10 +69,10 @@
         {
           "url": "https://aibe.lt/akcijos/",
           "count": 15,
-          "sha256": "97ad2990bcd056325e9bec5eb29d878588cdeed1947f4c41c4009c9f04fa2daa"
+          "sha256": "ca0ec262ffe332efb5c9786cb96ba46bafea6f4c8cc3dad187bee9843c13e5a4"
         }
       ],
-      "checked_at": "2026-12-12T22:31:47.136740+00:00"
+      "checked_at": "2026-12-13T21:59:39.221602+00:00"
     },
     {
       "store": "JYSK",
@@ -82,7 +82,7 @@
         "HTTP Error 403: Forbidden"
       ],
       "pages": [],
-      "checked_at": "2026-12-12T22:31:47.136740+00:00"
+      "checked_at": "2026-12-13T21:59:39.221602+00:00"
     },
     {
       "store": "Drogas",
@@ -92,7 +92,7 @@
         "HTTP Error 403: Forbidden"
       ],
       "pages": [],
-      "checked_at": "2026-12-12T22:31:47.136740+00:00"
+      "checked_at": "2026-12-13T21:59:39.221602+00:00"
     },
     {
       "store": "Pepco",
@@ -103,10 +103,10 @@
         {
           "url": "https://pepco.lt/",
           "count": 49,
-          "sha256": "69c43771a12cb298de6f401215955c6508b22ef7c1da8a296087fbb23160adf4"
+          "sha256": "a4e766810996b41e82eef50f6a02c0b524db2bb8fe91d81a9cb7ebc5defcab6e"
         }
       ],
-      "checked_at": "2026-12-12T22:31:47.136740+00:00"
+      "checked_at": "2026-12-13T21:59:39.221602+00:00"
     },
     {
       "store": "Barbora",
@@ -116,7 +116,7 @@
         "HTTP Error 301: Moved Permanently"
       ],
       "pages": [],
-      "checked_at": "2026-12-12T22:31:47.136740+00:00"
+      "checked_at": "2026-12-13T21:59:39.221602+00:00"
     },
     {
       "store": "Varle",
@@ -126,7 +126,7 @@
         "HTTP Error 403: Forbidden"
       ],
       "pages": [],
-      "checked_at": "2026-12-12T22:31:47.136740+00:00"
+      "checked_at": "2026-12-13T21:59:39.221602+00:00"
     },
     {
       "store": "Senukai",
@@ -136,7 +136,7 @@
         "HTTP Error 403: Forbidden"
       ],
       "pages": [],
-      "checked_at": "2026-12-12T22:31:47.136740+00:00"
+      "checked_at": "2026-12-13T21:59:39.221602+00:00"
     },
     {
       "store": "Lidl",
@@ -149,20 +149,20 @@
         {
           "url": "https://www.lidl.lt/",
           "count": 0,
-          "sha256": "5ea8bd0be98992a50e88a723b51be9ea091e5b128ee71a9755a8d2d87a48c02b"
+          "sha256": "a9f043a98528a77cc8deee5afe4c8833efab00ff15a6ee40794ebd7d4a61193a"
         }
       ],
-      "checked_at": "2026-12-12T22:31:47.136740+00:00"
+      "checked_at": "2026-12-13T21:59:39.221602+00:00"
     },
     {
       "store": "Rimi leidiniai",
       "status": "ok",
       "observations": 3,
       "errors": [],
-      "checked_at": "2026-12-12T22:32:35.779675+00:00"
+      "checked_at": "2026-12-13T22:00:28.345181+00:00"
     }
   ],
-  "total_observations": 7961,
-  "products": 664,
-  "new_observations": 439
+  "total_observations": 8399,
+  "products": 667,
+  "new_observations": 438
 }
